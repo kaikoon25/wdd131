@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8" />
+		<title>Site Plan</title>
+		<link type="text/css" rel="stylesheet" href="styles/site-plan.css" />
+		<link rel="icon" href="fav.ico">
+	</head>
+
+	<body>
+		<header>
+			<h1>Card Game Organization Project Plan</h1>
+			<h2>Joyce Koon</h2>
+			<h2>WDD 131</h2>
+			<!-- In the header above, add the name or your site, your name and class number. For example if you are in section 3 you would put WDD 131.03 -->
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>To create a website where users can keep track of the stats of their cards during a card game.</p>
+			<!-- change this -->
+
+			<h3>Audience</h3>
+			<p>Players of the card game</p>
+			<!-- change this -->
+
+			<h3>Dynamic elements</h3>
+			<p>On the home page for widescreens, cards will randomly be generated on both sides for visual decoration. On the card game simulation organization page, the user can click a button to randomly generate their cards, or select their cards. After which, the user can reduce or increase the hp and or energy of their card.</p>
+			<!-- change this -->
+
+			<hr />
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<!-- Replace this with some sort of logo for your site.  A logo can be as simple as the name of your site in a nice font :) -->
+			<img src="images/favicon.png" alt="Logo image" />
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+			<!--  The colors you choose for a website are one of the most important decisions you will make. Follow the instructions on the activity in iLearn then return and replace the color codes below with the hex color codes (the 6 digit numbers that show at the bottom of each color) for the colors you have chosen below.  You should have at least 2 colors but do not have to fill in all 4 if you do not need them.  -->
+
+			<!-- Copy and paste the URL to your finished palette below Make sure to paste it into both spots -->
+			<!-- https://coolors.co/ff1b1c-a8c256-000000-000000-e6aace -->
+			 <!-- https://coolors.co/ff1b1c-4c191b-c589e8-e3daff-ecfff8 -->
+			  <!-- https://coolors.co/ff1b1c-483c46-3c6e71-70ae6e-beee62 -->
+			Palette URL:
+			<a
+				href="https://coolors.co/000000-ff1b1c-a8c256-e6aace-000000"
+				target="_blank"
+				>https://coolors.co/396e94-e7c24f-a43312-381d2a-aabd8c</a
+			>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					<!-- Replace the numbers in the boxes below with your hex color codes. Then switch to the site-plan.css file and change your colors there as well. -->
+					<tr>
+						<td class="primary">[#000000]</td>
+						<td class="secondary">[#FF1B1C]</td>
+						<td class="accent1">[#A8C256]</td>
+						<td class="accent2">[#E6AACE]</td>
+					</tr>
+				</tbody>
+			</table>
+
+			
+
+			<h3>Pseudocode for your project</h3>
+
+			<p>
+				First and most important, I will create a list of objects, each object being an individual card. The properties of each object will include its image, element type, health stat, energy stat, and description.
+			</p>
+			<p>
+				On the home page, I need to make a random number generator function and function to select that number and its associated index in the character card list, of at least four different cards, to display. On mobile, this will be hidden.
+			</p>
+			<p>
+				On the simulation page, I will need to target buttons to make them function. One button will use the same function (random card generation) as the home page, but change different HTML. Every time this button is pressed, it should clear the cards (in HTML) added before re-adding new random cards. The other button should be a form where a user can type the number of the card they want, and after it should visually appear. There should also be another button that triggers and event to clear/erase all cards.
+			</p>
+			<p>
+				Also on that page, each card should be given buttons to increase or decrease either the health or energy. If the health falls to zero, code should run to erase that card's HTML or erase all the HTML and add back the other cards, if there were any.
+			</p>
+			<p>
+				In general for all pages, I will need to select from the DOM the buttons and HTML card groups.
+			</p>
+
+			<h3>Wireframes</h3>
+			<!-- <p>
+				Create wireframes for your project page(s). One for each page and list them
+				here. 
+			</p> -->
+
+			<h4>Landing page</h4>
+			<p>
+				For each page, I have a mobile and a web wireframe. In CSS, I will prioritize the mobile design.
+			</p>
+			<img src="images/wireframes/home-mobile.jpg" alt="home page wireframe on mobile"/>
+			<img src="images/wireframes/home-web.jpg" alt="home page wireframe on monitor">
+
+			<h4>Simulation page</h4>
+			<p>
+				An extra image for both mobile and web was added to show what the page looks like with and without cards added.
+			</p>
+			<img src="images/wireframes/simulation-mobile.jpg" alt="Simulation page wireframe on mobile" />
+			<img src="images/wireframes/simulation-mobile2.jpg" alt="Simulation page wireframe on mobile before">
+			<img src="images/wireframes/simulation-web.jpg" alt="Simulation page wireframe on web">
+			<img src="images/wireframes/simulation-web2.jpg" alt="Simulation page wireframe on web before">
+
+			<h4>List (of all cards) page</h4>
+			<!-- <p>
+				[Any additional details about page 2 that the wireframe does not make
+				clear]
+			</p> -->
+            <!-- Lists of all the possible cards* -->
+			 <img src="images/wireframes/list-mobile.jpg" alt="List page wireframe on mobile" />
+			 <img src="images/wireframes/list-web.jpg" alt="List page wireframe on web">
+		</main>
+	</body>
+</html>
