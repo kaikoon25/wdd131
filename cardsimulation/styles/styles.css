@@ -142,7 +142,7 @@ button {
     border: none;
     border-radius: 8px;
     background-color: #FF1B1C;
-    color: white;
+    color: #000000;
     font-weight: bold;
     cursor: pointer;
     transition: background-color 0.5s ease;
