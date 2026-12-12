@@ -481,6 +481,7 @@ const cards = [
     }
 ];
 
+// The functions below are for the home page and list page. 
 const cardHomeContainers = document.querySelectorAll(".mobile-home-cards");
 const cardList = document.querySelector("#card-list");
 
@@ -532,7 +533,6 @@ init();
 
 
 // Below is for the simulation page.
-
 
 function simulationCardTemplate(card, cardId) {
     return `

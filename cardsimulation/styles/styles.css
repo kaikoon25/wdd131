@@ -117,7 +117,6 @@ header nav a:hover {
 }
 
 .stats {
-    /* margin: 10px 15px 7px 35px; */
     padding-left: 5px;
     text-align: left;
     font-size: 0.8em;
@@ -130,6 +129,7 @@ header nav a:hover {
 .description-container p {
     font-size: 0.8em;
     padding: 5px;
+    text-align: left;
 }
 
 .buttons {
